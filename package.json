@@ -76,9 +76,9 @@
     "axios-cookiejar-support": "7.0.0",
     "http-cookie-agent": "8.0.0",
     "https-proxy-agent": "9.1.0",
-    "playwright-core": "1.65.2",
-    "tldts": "7.6.4",
-    "tough-cookie": "6.1.0",
+    "playwright-core": "1.66.0",
+    "tldts": "7.6.7",
+    "tough-cookie": "6.1.1",
     "undici": "8.14.1"
   },
   "devDependencies": {
@@ -86,14 +86,14 @@
     "@commitlint/config-angular": "21.3.0",
     "@skilbjo/config-rc": "1.0.63",
     "@tsconfig/node24": "24.0.6",
-    "@types/node": "26.6.11",
+    "@types/node": "26.6.12",
     "@typescript/native-preview": "7.0.0-dev.20260707.2",
-    "eslint": "10.16.0",
+    "eslint": "10.17.0",
     "eslint-import-resolver-typescript": "4.4.6",
     "husky": "9.1.7",
-    "knip": "6.51.1",
+    "knip": "6.55.0",
     "nodemon": "3.1.14",
-    "playwright": "1.65.2"
+    "playwright": "1.66.0"
   },
   "imports": {
     "#src/*.js": {
